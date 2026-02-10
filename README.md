@@ -1,2 +1,2 @@
-# estudos_programa-o_linear
+# estudos_programacao_linear
 Repositório de Estudos de Programação Linear
